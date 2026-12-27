@@ -101,6 +101,29 @@
       
       <article class="project-featured">
         <div class="project-featured-text">
+          <span class="project-tag">Teledetección · Cubos de datos</span>
+          <h3>Regularización de cubos Sentinel-2 para análisis fenológico</h3>
+          <p>
+            Flujo reproducible que armoniza imágenes Sentinel-2 en una grilla de 10 m, calcula NDVI y NDMI,
+            y regulariza las series cada 16 días para explorar la fenología y preparar datos para aprendizaje automático.
+          </p>
+          <ul class="tool-list">
+            <li>Sentinel-2</li>
+            <li>STAC</li>
+            <li>xarray</li>
+            <li>Dask</li>
+          </ul>
+          <a class="btn btn-small btn-primary" href="proyectos/regularization-eodatacubes/">Resumen</a>
+          <a class="btn btn-small btn-ghost" href="https://github.com/Zelaznog-J/regularization-EOdatacubes" target="_blank" rel="noopener">Ver repositorio →</a>
+          <a class="btn btn-small btn-ghost" href="https://colab.research.google.com/github/Zelaznog-J/regularization-EOdatacubes/blob/main/regularizacion_cubos_datos_v2.ipynb" target="_blank" rel="noopener">Abrir en Colab →</a>
+        </div>
+        <figure class="project-featured-image">
+          <img src="img/eodatacubes-ndvi.png" alt="Comparación de mapas NDVI de verano e invierno, generados con el cubo regularizado Sentinel-2">
+        </figure>
+      </article>
+
+      <article class="project-featured">
+        <div class="project-featured-text">
           <span class="project-tag">Topografía · Modelos de elevación</span>
           <h3>Curvas de nivel a partir de un DEM</h3>
           <p>
@@ -147,32 +170,6 @@
         </div>
         <figure class="project-featured-image">
           <img src="img/fieldmaps-penco.png" alt="Mapa interactivo de la comuna de Penco, Región del Biobío, generado con Lonboard a partir de los límites de FieldMaps">
-        </figure>
-      </article>
-
-      <article class="project-featured">
-        <div class="project-featured-text">
-          <span class="project-tag">Teledetección · Cubos de datos</span>
-          <h3>Regularización de cubos Sentinel-2 para análisis fenológico</h3>
-          <p>
-            Transformo adquisiciones Sentinel-2 irregulares en un cubo
-            espacio-temporal de 10 m y frecuencia de 16 días. El flujo armoniza
-            bandas, aplica máscara de calidad, calcula NDVI y NDMI, interpola y
-            suaviza las series, y genera estructuras listas para aprendizaje
-            automático y una zonificación fenológica con K-Means.
-          </p>
-          <ul class="tool-list">
-            <li>Sentinel-2</li>
-            <li>STAC</li>
-            <li>xarray</li>
-            <li>Dask</li>
-          </ul>
-          <a class="btn btn-small btn-primary" href="proyectos/regularization-eodatacubes/">Resumen</a>
-          <a class="btn btn-small btn-ghost" href="https://github.com/Zelaznog-J/regularization-EOdatacubes" target="_blank" rel="noopener">Ver repositorio →</a>
-          <a class="btn btn-small btn-ghost" href="https://colab.research.google.com/github/Zelaznog-J/regularization-EOdatacubes/blob/main/regularizacion_cubos_datos_v2.ipynb" target="_blank" rel="noopener">Abrir en Colab →</a>
-        </div>
-        <figure class="project-featured-image">
-          <img src="img/eodatacubes-ndvi.png" alt="Comparación de mapas NDVI de verano e invierno, generados con el cubo regularizado Sentinel-2">
         </figure>
       </article>
       
