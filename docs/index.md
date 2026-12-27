@@ -4,6 +4,12 @@
 
 Casos de análisis geoespacial con el razonamiento y las decisiones detrás de cada resultado, no solo el producto final.
 
+## Regularización de cubos Sentinel-2 para análisis fenológico
+
+Flujo reproducible que armoniza imágenes Sentinel-2 en una grilla de 10 m, calcula NDVI y NDMI, y regulariza las series cada 16 días para explorar la fenología y preparar datos para aprendizaje automático.
+
+[Ver resumen →](regularization-eodatacubes/index.md) · [Repositorio en GitHub](https://github.com/Zelaznog-J/regularization-EOdatacubes) · [Abrir notebook en Colab](https://colab.research.google.com/github/Zelaznog-J/regularization-EOdatacubes/blob/main/regularizacion_cubos_datos_v2.ipynb)
+
 ## Área quemada y severidad del incendio Penco–Lirquén con Sentinel-2
 
 Estimación de la superficie quemada y su severidad en enero de 2026 con escenas Sentinel-2 consultadas por STAC, dNBR corregido, umbral de Otsu y validación con focos VIIRS: 5 392 ha en la comuna de Penco. Python, xarray, Dask y GeoPandas.

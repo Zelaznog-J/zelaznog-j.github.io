@@ -12,7 +12,7 @@
       
       
       
-        <link rel="next" href="incendio-penco/">
+        <link rel="next" href="regularization-eodatacubes/">
       
       
         
@@ -320,6 +320,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#regularizacion-de-cubos-sentinel-2-para-analisis-fenologico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Regularización de cubos Sentinel-2 para análisis fenológico
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#area-quemada-y-severidad-del-incendio-pencolirquen-con-sentinel-2" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -378,6 +389,33 @@
   
 </nav>
       
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="regularization-eodatacubes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cubos de datos Sentinel-2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -544,6 +582,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#regularizacion-de-cubos-sentinel-2-para-analisis-fenologico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Regularización de cubos Sentinel-2 para análisis fenológico
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#area-quemada-y-severidad-del-incendio-pencolirquen-con-sentinel-2" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -618,6 +667,9 @@
 <h1 id="proyectos">Proyectos</h1>
 <p><a href="https://zelaznog-j.github.io/">← Volver al portafolio</a></p>
 <p>Casos de análisis geoespacial con el razonamiento y las decisiones detrás de cada resultado, no solo el producto final.</p>
+<h2 id="regularizacion-de-cubos-sentinel-2-para-analisis-fenologico">Regularización de cubos Sentinel-2 para análisis fenológico</h2>
+<p>Flujo reproducible que armoniza imágenes Sentinel-2 en una grilla de 10 m, calcula NDVI y NDMI, y regulariza las series cada 16 días para explorar la fenología y preparar datos para aprendizaje automático.</p>
+<p><a href="regularization-eodatacubes/">Ver resumen →</a> · <a href="https://github.com/Zelaznog-J/regularization-EOdatacubes">Repositorio en GitHub</a> · <a href="https://colab.research.google.com/github/Zelaznog-J/regularization-EOdatacubes/blob/main/regularizacion_cubos_datos_v2.ipynb">Abrir notebook en Colab</a></p>
 <h2 id="area-quemada-y-severidad-del-incendio-pencolirquen-con-sentinel-2">Área quemada y severidad del incendio Penco–Lirquén con Sentinel-2</h2>
 <p>Estimación de la superficie quemada y su severidad en enero de 2026 con escenas Sentinel-2 consultadas por STAC, dNBR corregido, umbral de Otsu y validación con focos VIIRS: 5 392 ha en la comuna de Penco. Python, xarray, Dask y GeoPandas.</p>
 <p><a href="incendio-penco/">Ver resumen →</a> · <a href="https://github.com/Zelaznog-J/incendio-penco-sentinel2">Repositorio en GitHub</a></p>
@@ -688,5 +740,112 @@
       <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
       
     
-  </body>
+  <script data-mkdocs-jupyter-mathjax="{&quot;url&quot;: &quot;https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.js&quot;, &quot;version&quot;: 4}">
+/* Shared by full pages and Material's instant navigation. */
+(() => {
+  const config = JSON.parse(document.currentScript.dataset.mkdocsJupyterMathjax);
+  if (window.mkdocsJupyterMathJax) return;
+
+  let loading;
+  let queue = Promise.resolve();
+  let previous = [];
+
+  const ready = async () => {
+    if (!loading) {
+      loading = (async () => {
+        let math = window.MathJax;
+        if (!math?.typesetPromise) {
+          const url = new URL(config.url, document.baseURI).href;
+          const existing = Array.from(document.scripts).find(script =>
+            script.src && (script.src === url || script.id === 'MathJax-script' ||
+              (/mathjax/i.test(script.src) &&
+               /\/(?:MathJax|latest|(?:tex|mml)(?:-mml)?-(?:chtml|svg))\.js(?:[?#]|$)/i.test(script.src))));
+          if (existing) {
+            if (!math?.startup?.promise) {
+              await new Promise((resolve, reject) => {
+                existing.addEventListener('load', resolve, { once: true });
+                existing.addEventListener('error', reject, { once: true });
+              });
+            }
+          } else {
+            // Keep site macros, delimiters and startup hooks when supplied.
+            const options = math || {};
+            window.MathJax = {
+              ...options,
+              loader: {
+                ...options.loader,
+                load: Array.from(new Set(['ui/safe', ...(options.loader?.load || [])]))
+              },
+              startup: { typeset: false, ...options.startup },
+              tex: {
+                tags: 'ams',
+                useLabelIds: true,
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true,
+                processEnvironments: true,
+                ...options.tex
+              }
+            };
+            await new Promise((resolve, reject) => {
+              const script = document.createElement('script');
+              script.src = config.url;
+              script.id = 'MathJax-script';
+              script.async = true;
+              script.onload = resolve;
+              script.onerror = reject;
+              document.head.appendChild(script);
+            });
+          }
+        }
+        math = window.MathJax;
+        await math.startup.promise;
+        return math;
+      })();
+    }
+    const math = await loading;
+    // A site owner can extend the v3 queue again on each navigation.
+    await math.startup.promise;
+    return math;
+  };
+
+  const unrendered = node => {
+    if (node.matches('mjx-container')) return [];
+    if (!node.querySelector('mjx-container')) return [node];
+    // In v3, scanning generated assistive MathML again produces nested output.
+    return Array.from(node.children).flatMap(unrendered);
+  };
+
+  const refresh = () => {
+    // A separate chain also serializes v3, without changing v4's startup promise.
+    queue = queue.then(async () => {
+      const notebooks = Array.from(document.querySelectorAll('.jupyter-wrapper'));
+      if (!notebooks.length && !previous.length) return;
+      if (notebooks.length === previous.length &&
+          notebooks.every((node, index) => node === previous[index])) return;
+      const math = await ready();
+      if (previous.length) {
+        math.typesetClear(previous);
+        math.texReset();
+      }
+      previous = notebooks.filter(node => node.isConnected);
+      const pending = previous.flatMap(unrendered);
+      if (pending.length) await math.typesetPromise(pending);
+    }).catch(error => console.error('mkdocs-jupyter: MathJax rendering failed', error));
+    return queue;
+  };
+
+  window.mkdocsJupyterMathJax = { refresh };
+  const start = () => {
+    if (typeof document$ !== 'undefined') document$.subscribe(refresh);
+    else refresh();
+  };
+  // Theme bundles and user-provided MathJax scripts can follow notebook content.
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', start, { once: true });
+  } else start();
+})();
+
+</script>
+</body>
 </html>
