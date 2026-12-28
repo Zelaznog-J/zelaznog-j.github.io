@@ -30,6 +30,6 @@ nav:
   - Cubos de datos Sentinel-2: regularization-eodatacubes/index.md
   - Incendio Penco–Lirquén (Sentinel-2): incendio-penco/index.md
   - Precipitación en Chile (ERA5): precipitacion-era5/index.md
-  - Temperatura en Chile (ERA5): temperatura-era5/index.md
-  - Límites administrativos (Overture): overture/index.md
+  - Temperatura en Chile (ERA5): temperatura-era5/index.mdS
   - Límites administrativos (FieldMaps): fieldmaps/index.md
+  - Límites administrativos (Overture): overture/index.md
